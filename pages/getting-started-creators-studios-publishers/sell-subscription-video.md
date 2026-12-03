@@ -1,15 +1,31 @@
 ---
 title: Sell Subscription Video
 description: >-
-  Add Your Content to Rad TV's Premium Subscription to Reach an Existing
-  Audience
+  Offer a monthly creator subscription for your channel and make videos that
+  only your creator subscribers can watch.
 ---
 
-[Approved Creators](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/) have the option to monetize content through Rad TV's Premium Subscription.[ ](/docs/getting-started-creators-studios-publishers/become-an-approved-creator-legacy/)
+A creator subscription is a monthly subscription to your channel, at a price you set. Your creator subscribers unlock your subscriber-only videos on every device Rad TV is on. Fans pay on the web, so there's no app-store cut.
 
-* The Premium Subscription pays creators on a percentage basis of the minutes watched of their content.
-* Only Rad TV Premium Subscribers are able to view content included in the Premium Subscription.
+## How it works
 
-For example, Rad TV splits the monthly subscription revenue 70/30 with creators. 70% for the creators and 30% for Rad TV. That 70% is then split among all Approved Creators included in the subscription based on minutes watched. If you're a creator whose content is watched 20% of the total minutes for the month, you will receive 20% of the 70% set aside each month for creators.
+* You get one creator subscription per channel. You choose the price, from $4.99 to $99.99 a month.
+* When you upload or edit a video, pick **Creator subscribers only** to make it a subscriber-only video. Pick **Free to watch** to let anyone watch it.
+* Rad TV keeps 15% plus card processing (2.9% + 30 cents per payment), and you get the rest. For example, you keep $3.80 from a $4.99 subscription and $7.90 from a $9.99 subscription.
+* If you change your price, your existing creator subscribers keep the price they joined at.
+* Fans can also send you tips, on a video or on your channel.
 
-[Become an Approved Creator](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/)
+## Before you start
+
+To offer a creator subscription, you need:
+
+1. A [verified channel](/docs/getting-started-creators-studios-publishers/get-verified/).
+2. Payouts set up through Stripe in [Creator Studio > Monetization](https://rad.live/studio/monetization/). Payouts work in the US, Canada, Switzerland, Norway and Liechtenstein. UK and EU payouts are invite-only for now.
+3. If you're outside the US, an approved W-8BEN or W-8BEN-E.
+
+Then set your price in Creator Studio > Monetization. For the steps one at a time, see [Set Up Creator Subscription Payments](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/).
+
+> [!NOTE]
+> Rad TV Premium is no longer a way to earn. The Rad TV Premium revenue pool, which shared Premium revenue by minutes watched, was removed from the Creator Terms on December 1, 2026. You can't add videos to Rad TV Premium anymore. Videos that already have it keep that setting until you change it.
+
+Fees, payouts, countries and tax forms are all in [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/).

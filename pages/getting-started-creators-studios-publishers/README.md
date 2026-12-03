@@ -10,24 +10,30 @@ Rad TV has apps on, and distribution to, major streaming devices like Apple TV, 
 
 **Benefits for Creators:**
 
-* 4K Upscaling
-* Upmixing Audio from Stereo to 5.1 and 7.1
-* AI Auto-Generated Captions
-* Download Assets anywhere and anytime
-* Monetize Day 1
-* Larger revenue shares (33% more than YouTube)
+* Earn from creator subscriptions and tips, with no paid plan needed
+* Simple fees: Rad TV keeps 15% plus card processing, and you get the rest
+* Fans pay on the web, so there's no app-store cut
 * Remove middlemen
 * Reach an entirely new audience
 * Distribute globally to major streaming devices, including VR
 * Almost no restrictions on your storytelling
 
-Rad TV's Creator Studio provides creators and studios access to add content to the Rad TV Premium Subscription, publish free videos, view earnings and analytics, and manage their business.
+**Optional AI tools with [Creator+](https://rad.live/payment/?plan=f3145a1a-312f-47c7-8d32-51a3abf527d9) ($29.99 a month, 7-day trial):**
 
-Creators can upload nearly any type of video file and monetize their content through our traditional Premium and Premium+ subscriptions.
+* 4K Upscaling
+* Upmixing Audio from Stereo to 5.1 and 7.1
+* AI Subtitles
+* Original Downloads
+
+You don't need Creator+ to earn, and it doesn't change your fees.
+
+Rad TV's Creator Studio lets creators and studios publish free and subscriber-only videos, set up payouts, view earnings and analytics, and manage their business.
+
+Creators can upload nearly any type of video file and earn from it with a creator subscription for their channel and tips from fans. See [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/) for what you keep, when you get paid and where payouts work.
 
 **Multiple Ways to Sell or Publish Free Content:**
 
-* Include in the Rad TV Premium Subscription
+* Offer a [creator subscription](/docs/getting-started-creators-studios-publishers/sell-subscription-video/) for your channel, and accept tips
 * Distribute FAST (Free Ad Supported TV) Channels
 * Create an RSS feed of your existing content
 

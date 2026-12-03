@@ -7,7 +7,7 @@ The Rad TV team is working hard to get your content in front of as many consumer
 
 For starters, all of your followers on Rad TV are notified every time you make a video public. This email provides a direct link to your new content so viewers are just 1 click away from your creations.
 
-On top of that we are featuring creator content across our entire platform including all of our apps. Whether your content is made available for free, or within our subscriptions, we are doing our best to generate clicks and get as many eyes on your content as possible. To give your content the best chance of generating clicks here are some things to consider:
+On top of that we are featuring creator content across our entire platform including all of our apps. Whether your content is free to watch or for your creator subscribers, we are doing our best to generate clicks and get as many eyes on your content as possible. To give your content the best chance of generating clicks here are some things to consider:
 
 **How does your channel make you feel?**
 
@@ -29,9 +29,13 @@ Need to add cover photos to your videos or update titles and descriptions? Head 
 
 Trailers go a long way when promoting content. Consider creating clips or a trailer to share on socials that gets followers excited and drives clicks to your content.
 
-**Do you have any free content available for potential buyers to check out before committing to our subscriptions?**
+**Do you have any free content available for fans to check out before they subscribe to your channel?**
 
 The freemium model works. Getting viewers in the door and showing them your awesome content is a great step towards enticing them to subscribe. Try uploading a few pieces of content and making them available for free.
+
+**Have you switched on tips?**
+
+Not every fan is ready to subscribe. With tips switched on, fans can still support you with a one-off tip on a video or on your channel.
 
 **Have you promoted your content on social media?**
 
@@ -46,5 +50,7 @@ As creators we understand the feeling of endless promotion and how it can seem l
 **Collaborate with other creators or even marketers**
 
 Consider collaborating with another creator on a piece or collection for cross-promotion and a collective tag team!
+
+Want to know what you keep from each subscription and tip, and when you get paid? See [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/).
 
 Ready to upload your next piece? [Let's Go!](https://rad.live/channel/)

@@ -99,4 +99,4 @@ You will be taken to your playlists page. To edit a playlist click the pencil ic
 
 ![](/assets/21%20Click%20the%20pencil%20to%20edit%20your%20playlist.webp "Edit Playlists")
 
-That’s it! Great work! You are now a Rad TV playlist pro! [Click here](/docs/getting-started-creators-studios-publishers/sell-individual-videos/) to learn about monetizing your content on Rad TV.
+That’s it! Great work! You are now a Rad TV playlist pro! [Click here](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/) to learn about earning from your content on Rad TV.

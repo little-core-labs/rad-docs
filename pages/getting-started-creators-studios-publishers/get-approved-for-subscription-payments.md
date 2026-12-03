@@ -1,18 +1,42 @@
 ---
-title: Get Approved for Subscription Payments
-description: How-to become an Approved Creator on Rad TV
-hidden: true
+title: Set Up Creator Subscription Payments
+description: >-
+  The steps to start earning from creator subscriptions and tips on Rad TV: get
+  verified, set up payouts with Stripe, and set your price.
 ---
 
-Approved Creators are a step above Verified creators, and meet the necessary criteria to [monetize content by putting it behind the Rad TV Premium Subscription](/docs/getting-started-creators-studios-publishers/sell-subscription-video/)—This allows creators to monetize content on per minutes watched basis.
+Here's how to start earning from creator subscriptions and tips. It's free: you don't need a paid plan.
 
-**To qualify as an Approved Creator, a channel must meet the following requirements:**
+> [!NOTE]
+> This page used to describe the Approved Creator program, connecting a wallet, and adding videos to Rad TV Premium. None of that applies anymore. You now earn from creator subscriptions and tips, and Stripe pays you to your bank account.
 
-1. Your Channel must be Verified on Rad TV, which involves a few simple steps to make sure your channel is fully set up and of high quality. Learn more about how to get [Verified](/docs/getting-started-creators-studios-publishers/get-verified/).
-2. You have connected a wallet via the Account Subscription Tab
-   1. Click on your profile picture in the top right hand corner at [RadTV.com](https://rad.live/edit-account/) and navigate to the "Account" page > Click on the "Subscription" tab > Click Register or Update Wallet ([Click here for a how-to video](https://rad.live/watch/feature/4042600b-249b-4b08-93e5-194294b6d517/).)
+## 1. Get your channel verified
 
-![](/assets/Screenshot%202024-12-27%20at%203.07.39%E2%80%AFPM.webp "Account > Subscription Tab")
+Your channel needs a complete profile, at least one complete video and one linked social account. Then request verification in Creator Studio, and our team reviews your channel. See [Get Verified](/docs/getting-started-creators-studios-publishers/get-verified/).
 
-3. Once Verified and you've connected a wallet to your account, fill out this [form](https://bit.ly/RadTV_ApprovedCreator) and our content team will respond via email.
-4. Once you're Approved, you can start adding content to the Premium Subscription. Read more [here](/docs/getting-started-creators-studios-publishers/sell-subscription-video/).
+## 2. Set up payouts with Stripe
+
+1. Open [Creator Studio > Monetization](https://rad.live/studio/monetization/).
+2. Read the [Creator Terms of Service](https://rad.live/creator-terms-of-service/) and tick the box to agree to them.
+3. Start payout setup. Stripe (Stripe Express) verifies your identity, collects your tax details and connects your bank account.
+
+Payouts work in the US, Canada, Switzerland, Norway and Liechtenstein. UK and EU payouts are invite-only for now, so new creators there can't set up payouts yet. Payouts aren't available in other countries.
+
+## 3. Outside the US: upload a W-8BEN
+
+If you're outside the US, upload a signed W-8BEN (for individuals) or W-8BEN-E (for entities) in Creator Studio > Monetization. Payments are paused until Rad TV approves your form. An approved form lasts 3 calendar years.
+
+## 4. Set your price, switch on tips, or both
+
+* **Creator subscription:** set a monthly price from $4.99 to $99.99.
+* **Tips:** fans can tip from $3 to $500, on a video or on your channel.
+
+Rad TV keeps 15% plus card processing (2.9% + 30 cents per payment), and you get the rest.
+
+## 5. Add subscriber-only videos
+
+When you upload or edit a video, pick **Creator subscribers only**. Your creator subscribers can then watch it on every device Rad TV is on. Learn more in [Sell Subscription Video](/docs/getting-started-creators-studios-publishers/sell-subscription-video/).
+
+## Next
+
+See [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/) for worked examples of the fee, the payout schedule and where to see your earnings.

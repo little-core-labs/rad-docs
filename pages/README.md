@@ -8,7 +8,7 @@ description: >-
 
 In these docs, you will learn how to:
 
-* Become an [Approved Creator](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/) and [Have Your Content Discoverable](/docs/getting-started-creators-studios-publishers/get-verified/) On All Rad TV Apps and [Included in the Premium Subscription](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/)
+* [Get Verified](/docs/getting-started-creators-studios-publishers/get-verified/) and Have Your Content Discoverable On All Rad TV Apps, then [Earn From Creator Subscriptions and Tips](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/)
 * Develop applications using the Rad TV [API](https://developers.rad.live/)
 * [Create RSS Feeds](/docs/getting-started-creators-studios-publishers/publish-rss-from-outside-server/)
 * [Launch a FAST Channel ](/docs/getting-started-creators-studios-publishers/distribute-your-fast-channel/)on Rad TV Instantly
