@@ -87,6 +87,12 @@ Once you have entered all metadata click the '>' button at the bottom of the for
 
 7. Monetization: After you click the ‘>’ button you will be taken to the monetization page where you can select how/if you would like to monetize this piece of content. If you want to make your video available for anyone to watch click the ‘Publish Video’ button.
 
+Who can watch a video:
+
+* **Free to watch:** anyone on Rad TV can watch it.
+* **Creator subscribers only:** only fans who subscribe to your channel can watch it. To offer this, you need a verified channel, payouts set up, a subscription price and, if you're outside the US, an approved W-8BEN. See [Set Up Creator Subscription Payments](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/).
+* **Rad TV Premium:** no longer offered. A video that already has it keeps it until you pick another option.
+
 After you click the publish video button you will be taken back to your '[My Videos](https://rad.live/studio/videos/)' page
 
 ![](/assets/Screenshot%202025-06-18%20at%203.48.07%E2%80%AFPM.webp "My Videos")
@@ -114,3 +120,8 @@ https://discord.gg/radtv
 <a id="ready-to-monetize-lets-go"></a>
 
 ## Ready to monetize? Let's Go! 👇
+
+Earn from your videos with a creator subscription for your channel and tips from fans:
+
+* [Set Up Creator Subscription Payments](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/): get verified, set up payouts with Stripe, and set your price.
+* [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/): what you keep, when you get paid, and where payouts work.

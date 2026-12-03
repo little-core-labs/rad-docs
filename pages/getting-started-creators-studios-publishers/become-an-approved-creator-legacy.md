@@ -7,6 +7,9 @@ description: >-
 hidden: true
 ---
 
+> [!NOTE]
+> This page describes the older Approved Creator program for selling videos with cryptocurrency. Rad TV Premium is no longer offered to creators. To earn from creator subscriptions and tips, paid to your bank through Stripe, see [Set Up Creator Subscription Payments](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/) and [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/).
+
 There are two types of **Creators** on Rad TV.
 
 * **Approved Creators**
@@ -15,11 +18,8 @@ There are two types of **Creators** on Rad TV.
 **Approved Creators** gain a couple of major benefits.
 
 * If an Approved Creator wants to [Sell Individual Videos](/docs/getting-started-creators-studios-publishers/sell-individual-videos/), their content will be made available across all devices Rad TV is on, including PlayStation, Android, Amazon Fire, Apple, Meta Quest, and the Web.
-* Approved Creators can have their content included into Rad TV's **Premium Subscription** for even greater reach and revenue opportunity to an existing subscriber base, joining a large number of publishers already distributing content through Rad TV's Premium Subscription.
 * Prioritized Feature Placement Across Apps
-* Rad TV Sponsorship Consideration\
-  \
-  *Note: Inclusion in Rad TV's Premium Subscription requires providing Rad with your business and/or banking details in order to process fiat, non-cryptocurrency, payouts.* [Sell Subscription Video](/docs/getting-started-creators-studios-publishers/sell-subscription-video/)
+* Rad TV Sponsorship Consideration
 
 **Requirements** to become an approved creator on Rad TV**:**
 
@@ -35,7 +35,7 @@ Once the requirements above have been met you are eligible to apply.
   \
   *Note: Soon you will be able to do this on the website by adding the appropriate information.*
 
-**Private Creators** can still upload and sell **Individual Videos**, but this content will be hidden from the app discovery across devices and will not be included in the Rad TV Premium Subscription. We don't want to stifle creativity, but want to ensure a good user experience first and foremost.
+**Private Creators** can still upload and sell **Individual Videos**, but this content will be hidden from the app discovery across devices. We don't want to stifle creativity, but want to ensure a good user experience first and foremost.
 
 **Private Creators** will still be able to access their content in their account.
 

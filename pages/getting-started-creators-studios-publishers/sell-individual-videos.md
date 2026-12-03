@@ -6,6 +6,9 @@ description: >-
 hidden: true
 ---
 
+> [!NOTE]
+> This page covers selling videos onchain with cryptocurrency, an older feature. To earn from creator subscriptions and tips, paid to your bank through Stripe, see [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/).
+
 **Monetizing Video Content**
 
 You can publish video content utilizing Ethereum based smart contracts and Coinbase's Layer 2 network, Base, with support for other chains coming soon.
@@ -48,7 +51,7 @@ On your device, go to *[metamask.io](https://metamask.io/)*. From there, click t
 
 MetaMask allows you to load a wallet you’ve made before. If you’re new to crypto, choose Create a new wallet.
 
-After choosing a password, grab a pen, a piece of paper, and get the room to yourself. MetaMask will lead you through steps to back up your Secret Recovery Phase (seed phrase). This is very important—you’ll use these twelve words to secure/recover your crypto.
+After choosing a password, grab a pen, a piece of paper, and get the room to yourself. MetaMask will lead you through steps to back up your Secret Recovery Phase (seed phrase). This is very important: you’ll use these twelve words to secure/recover your crypto.
 
 They resemble a nuclear launch code from a Bond film. Here's an example:
 
