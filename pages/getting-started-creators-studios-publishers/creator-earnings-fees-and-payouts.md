@@ -13,7 +13,7 @@ The [Creator Terms of Service](https://rad.live/creator-terms-of-service/) (date
 - **Tips.** Fans can send you a one-off tip on a video or on your channel.
 
 > [!NOTE]
-> Rad TV Premium is no longer a way to earn. The Rad TV Premium revenue pool, which shared Premium revenue by minutes watched, was removed from the Creator Terms on December 1, 2026. You can't add videos to Rad TV Premium anymore: Creator Studio shows it as "No longer offered". Videos that already have it keep that setting until you change it.
+> Rad TV Premium is no longer a way to earn. The Rad TV Premium revenue pool, which shared Premium revenue by minutes watched, was removed from the Rad TV Terms of Service on December 1, 2026. You can't add videos to Rad TV Premium anymore: Creator Studio shows it as "No longer offered". Videos that already have it keep that setting until you change it.
 
 **Creator+ is optional.** Creator+ ($29.99 a month, 7-day trial) is a separate subscription for AI tools: 4K upscaling, 5.1 surround upmixing, AI subtitles, original downloads and Workshop. You don't need it to earn, and it doesn't change your fees.
 

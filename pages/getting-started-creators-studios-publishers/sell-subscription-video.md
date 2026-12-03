@@ -26,6 +26,6 @@ To offer a creator subscription, you need:
 Then set your price in Creator Studio > Monetization. For the steps one at a time, see [Set Up Creator Subscription Payments](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/).
 
 > [!NOTE]
-> Rad TV Premium is no longer a way to earn. The Rad TV Premium revenue pool, which shared Premium revenue by minutes watched, was removed from the Creator Terms on December 1, 2026. You can't add videos to Rad TV Premium anymore. Videos that already have it keep that setting until you change it.
+> Rad TV Premium is no longer a way to earn. The Rad TV Premium revenue pool, which shared Premium revenue by minutes watched, was removed from the Rad TV Terms of Service on December 1, 2026. You can't add videos to Rad TV Premium anymore. Videos that already have it keep that setting until you change it.
 
 Fees, payouts, countries and tax forms are all in [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/).
