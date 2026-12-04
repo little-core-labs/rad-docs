@@ -59,7 +59,7 @@ If your channel had a $2.99 subscription before December 1, 2026, it kept that p
 
 Rad TV sends your payouts. Stripe does not pay you on its own schedule. Your earnings build up as a balance in your Stripe account, and Rad TV pays that balance out to your bank account in the first week of each month.
 
-- **When:** Rad TV's payout job acts only on days 1 to 7 of each month (UTC). It makes one payout attempt per account per month.
+- **When:** payouts go out between the 1st and the 7th of each month (UTC), at most one a month.
 - **How much:** it pays your whole available balance in a currency when that balance is at least about $25 (USD 25, CAD 35, CHF 25, NOK 275, EUR 25, GBP 20). A smaller balance carries over to the next month.
 - **Outside the US:** if you're based outside the US, Rad TV pays any balance once 45 days have passed since your last payout that did not fail. So you're paid at least about every two months, whatever the amount. The Creator Terms promise payment at least every 80 days.
 - **In the US:** you're paid at least once a year, whatever the amount.
@@ -77,7 +77,7 @@ You're paid in a later month once that is cleared.
 
 ### If your bank refuses a payout
 
-Stripe returns the money to your Stripe balance. Rad TV tries again the next month. To fix your bank details, open your Stripe Express dashboard with the **Manage payouts** link in Creator Studio > Monetization.
+Stripe returns the money to your Stripe balance. Rad TV tries again the next month. To fix your bank details, open your Stripe Express dashboard with the **Manage on Stripe** button in Creator Studio > Monetization.
 
 ## Where payouts work
 
