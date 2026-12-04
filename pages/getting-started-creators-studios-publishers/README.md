@@ -18,9 +18,9 @@ Rad TV has apps on, and distribution to, major streaming devices like Apple TV, 
 * Distribute globally to major streaming devices, including VR
 * Almost no restrictions on your storytelling
 
-**Optional AI tools with [Creator+](https://rad.live/payment/?plan=f3145a1a-312f-47c7-8d32-51a3abf527d9) ($29.99 a month, 7-day trial):**
+**Optional AI tools with [Creator+](https://rad.live/payment/?plan=8b4bf606-a1bd-4ead-90ed-e39341a8cbd3) ($29.99 a month, 7-day trial):**
 
-* 4K Upscaling
+* 4K Upscaling, 120 minutes a month (also included with Premium+; see [4K Video Upscaling](/docs/getting-started-creators-studios-publishers/4k-video-upscaling/))
 * Upmixing Audio from Stereo to 5.1 and 7.1
 * AI Subtitles
 * Original Downloads

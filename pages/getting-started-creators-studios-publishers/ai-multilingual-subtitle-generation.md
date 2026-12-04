@@ -3,11 +3,11 @@ title: AI Multilingual Subtitle Generation
 description: How to generate subtitles using AI.
 ---
 
-Creators who are [Creator+](https://rad.live/payment/?plan=f3145a1a-312f-47c7-8d32-51a3abf527d9) subscribers can now insert subtitles into their videos, with support for ~100 languages.
+Creators who are [Creator+](https://rad.live/payment/?plan=8b4bf606-a1bd-4ead-90ed-e39341a8cbd3) subscribers can now insert subtitles into their videos, with support for ~100 languages.
 
 **Generating multilingual subtitles on Rad TV is a straightforward process:**
 
-1. Make sure you are a [Creator+](https://rad.live/payment/?plan=f3145a1a-312f-47c7-8d32-51a3abf527d9) Subscriber.
+1. Make sure you are a [Creator+](https://rad.live/payment/?plan=8b4bf606-a1bd-4ead-90ed-e39341a8cbd3) Subscriber.
 2. Upload a video in the Creator Studio.
 3. Select the checkbox to Enhance the video.
 4. Click Upload.
