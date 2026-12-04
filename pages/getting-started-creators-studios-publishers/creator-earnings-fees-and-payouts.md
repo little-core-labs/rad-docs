@@ -1,11 +1,13 @@
 ---
 title: "Creator Earnings: Fees, Payouts and Tax Forms"
-description: How you earn on Rad TV with creator subscriptions and tips, what Rad TV keeps, when and where Stripe pays you, and the tax forms you need.
+description: How you earn on Rad TV with creator subscriptions and tips, what Rad TV keeps, when Rad TV pays you through Stripe, and the tax forms you need.
 ---
 
 You can earn on Rad TV in two ways: a monthly creator subscription for your channel, and tips from fans. You don't need a paid plan to earn. This page covers what you need, what you keep, when you get paid, where payouts work and which tax forms you need.
 
 The [Creator Terms of Service](https://rad.live/creator-terms-of-service/) (dated December 1, 2026) are the full rules. For an overview of Rad TV for creators, see [rad.live/creators](https://rad.live/creators/).
+
+New creators accept the Creator Terms in Creator Studio when they start payout setup. If you set up payouts before the December 1, 2026 version, Creator Studio shows a prompt to review and accept the current Creator Terms.
 
 ## Ways to earn
 
@@ -30,6 +32,8 @@ For the steps one at a time, see [Set Up Creator Subscription Payments](/docs/ge
 
 Rad TV keeps 15% plus card processing (2.9% + 30 cents per payment). It's the same for creator subscriptions and tips. Stripe takes it automatically from each payment, and you get the rest. There are no other fees.
 
+For a subscription, the fee is worked out as one percentage of the price, rounded up to the nearest hundredth of a percent. The amounts below are approximate.
+
 | Fan pays | You keep |
 | --- | --- |
 | $4.99 subscription | $3.80 |
@@ -53,11 +57,27 @@ If your channel had a $2.99 subscription before December 1, 2026, it kept that p
 
 ## Payouts
 
-Stripe pays your earnings to your bank account once a month, on the 1st, after Stripe's normal pending period.
+Rad TV sends your payouts. Stripe does not pay you on its own schedule. Your earnings build up as a balance in your Stripe account, and Rad TV pays that balance out to your bank account in the first week of each month.
 
-- Payouts are monthly, and a balance under $25 may carry over to a later month.
-- If you're outside the US, you're paid at least every 80 days, whatever the amount.
-- Your balance can be in your local currency. Fans still pay in US dollars.
+- **When:** Rad TV's payout job acts only on days 1 to 7 of each month (UTC). It makes one payout attempt per account per month.
+- **How much:** it pays your whole available balance in a currency when that balance is at least about $25 (USD 25, CAD 35, CHF 25, NOK 275, EUR 25, GBP 20). A smaller balance carries over to the next month.
+- **Outside the US:** if you're based outside the US, Rad TV pays any balance once 45 days have passed since your last payout that did not fail. So you're paid at least about every two months, whatever the amount. The Creator Terms promise payment at least every 80 days.
+- **In the US:** you're paid at least once a year, whatever the amount.
+- **Available balance:** money becomes available after Stripe's normal processing period. Only available money is paid out.
+- **Currency:** fans pay in US dollars. Stripe converts the money to the currency of your payout account.
+
+### When a payout is skipped
+
+Rad TV skips your account for the month if:
+
+- Stripe has not enabled your account for payouts yet, for example while it finishes verifying you.
+- Your payouts are on hold because your tax form is missing, waiting for review or expired.
+
+You're paid in a later month once that is cleared.
+
+### If your bank refuses a payout
+
+Stripe returns the money to your Stripe balance. Rad TV tries again the next month. To fix your bank details, open your Stripe Express dashboard with the **Manage payouts** link in Creator Studio > Monetization.
 
 ## Where payouts work
 
@@ -67,7 +87,7 @@ Stripe pays your earnings to your bank account once a month, on the 1st, after S
 | United Kingdom and the European Union (all 27 member states) | Invite-only for now |
 | Everywhere else | Not available |
 
-UK and EU payouts are invite-only for now, so new creators there can't set up payouts yet.
+UK and EU payouts are invite-only for now, so new creators there can't set up payouts yet. UK and EU creators who were already set up are paused: they can't take new payments for now.
 
 Fans can pay from almost anywhere, on the web.
 
@@ -75,12 +95,19 @@ Fans can pay from almost anywhere, on the web.
 
 Stripe verifies your identity and collects your tax details when you set up payouts.
 
+### Creators in the US
+
+Stripe collects your tax information when you set up payouts.
+
 ### Creators outside the US: W-8BEN
 
-Rad TV is a US platform, so creators outside the US need a US tax form on file. Upload a signed W-8BEN (for individuals) or W-8BEN-E (for entities, such as a company) in [Creator Studio > Monetization](https://rad.live/studio/monetization/).
+Rad TV is a US platform, so creators outside the US need a US tax form on file. Upload a signed W-8BEN (for individuals) or W-8BEN-E (for entities, such as a company) in [Creator Studio > Monetization](https://rad.live/studio/monetization/). Rad TV reviews it.
 
-- Payments are paused until Rad TV approves your form.
+- Fans can't pay you until Rad TV approves your form.
+- Your payouts are held while your form is missing or expired.
 - An approved form lasts 3 calendar years.
+- You get a reminder 60 days before your form expires, and a notice when it expires.
+- If no valid form is approved within 30 days after your form expires, Rad TV pauses billing on your creator subscriptions. Your fans are not charged and keep their access. When a new form is approved, billing resumes.
 
 Rad TV can't give tax advice. For questions about your own taxes, talk to a tax professional.
 
