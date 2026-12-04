@@ -20,7 +20,7 @@ A creator subscription is a monthly subscription to your channel, at a price you
 To offer a creator subscription, you need:
 
 1. A [verified channel](/docs/getting-started-creators-studios-publishers/get-verified/).
-2. Payouts set up through Stripe in [Creator Studio > Monetization](https://rad.live/studio/monetization/). Payouts work in the US, Canada, Switzerland, Norway and Liechtenstein. UK and EU payouts are invite-only for now.
+2. Payouts set up through Stripe in [Creator Studio > Monetization](https://rad.live/studio/monetization/). Payouts work in the US, Canada, Switzerland, Norway and Liechtenstein. UK and EU payouts are invite-only for now, and UK and EU creators who were already set up are paused.
 3. If you're outside the US, an approved W-8BEN or W-8BEN-E.
 
 Then set your price in Creator Studio > Monetization. For the steps one at a time, see [Set Up Creator Subscription Payments](/docs/getting-started-creators-studios-publishers/get-approved-for-subscription-payments/).

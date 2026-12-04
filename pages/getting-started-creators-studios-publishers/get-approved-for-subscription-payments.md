@@ -17,14 +17,14 @@ Your channel needs a complete profile, at least one complete video and one linke
 ## 2. Set up payouts with Stripe
 
 1. Open [Creator Studio > Monetization](https://rad.live/studio/monetization/).
-2. Read the [Creator Terms of Service](https://rad.live/creator-terms-of-service/) and tick the box to agree to them.
+2. Read the [Creator Terms of Service](https://rad.live/creator-terms-of-service/) and tick the box to accept them. If you set up payouts before the December 1, 2026 version, Creator Studio shows a prompt to review and accept the current terms.
 3. Start payout setup. Stripe (Stripe Express) verifies your identity, collects your tax details and connects your bank account.
 
-Payouts work in the US, Canada, Switzerland, Norway and Liechtenstein. UK and EU payouts are invite-only for now, so new creators there can't set up payouts yet. Payouts aren't available in other countries.
+Payouts work in the US, Canada, Switzerland, Norway and Liechtenstein. UK and EU payouts are invite-only for now, so new creators there can't set up payouts yet. UK and EU creators who were already set up are paused: they can't take new payments for now. Payouts aren't available in other countries.
 
 ## 3. Outside the US: upload a W-8BEN
 
-If you're outside the US, upload a signed W-8BEN (for individuals) or W-8BEN-E (for entities) in Creator Studio > Monetization. Payments are paused until Rad TV approves your form. An approved form lasts 3 calendar years.
+If you're outside the US, upload a signed W-8BEN (for individuals) or W-8BEN-E (for entities) in Creator Studio > Monetization. Rad TV reviews it. Fans can't pay you until your form is approved, and payouts are held while it is missing or expired. An approved form lasts 3 calendar years. You get a reminder 60 days before it expires.
 
 ## 4. Set your price, switch on tips, or both
 
@@ -39,4 +39,4 @@ When you upload or edit a video, pick **Creator subscribers only**. Your creator
 
 ## Next
 
-See [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/) for worked examples of the fee, the payout schedule and where to see your earnings.
+See [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/) for worked examples of the fee, when Rad TV pays you (the first week of each month) and where to see your earnings.
