@@ -72,6 +72,15 @@ After a new payment method has been entered and confirmed your subscription will
 
 - - -
 
+### Creator Subscriptions
+
+Your subscriptions to individual creators are separate from your Rad TV plan. See them in [Billing > Creator subscriptions](https://rad.live/billing?view=creator-subscriptions): each one shows its price, its status and when it renews.
+
+* **Cancel**: stops the subscription at the end of the period you've paid for. You keep access until then.
+* **Billing paused**: Rad TV has paused billing for that creator's subscriptions for now. You aren't charged while it's paused, and you keep your access to their members-only videos. We email you when billing pauses, and again before you're charged when it restarts.
+
+- - -
+
 ### RSS Feeds
 
 ![](/assets/rad-account-management-3-rss.webp)
