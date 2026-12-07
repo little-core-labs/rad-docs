@@ -37,7 +37,7 @@ ChatGPT renames these menus from time to time. If a step looks different, look f
 
 - "What videos are on my Rad TV channel?"
 - "Publish this video to my channel as a draft: [link]", then "Is it ready yet?"
-- "Publish this video with enhancement on." (Creator+: upscales your video up to 4K and upmixes stereo audio to surround. See [4K Video Upscaling](https://rad.live/docs/getting-started-creators-studios-publishers/4k-video-upscaling/) and [Surround Sound Upmixing](https://rad.live/docs/getting-started-creators-studios-publishers/surround-sound-upmixing-from-stereo-to-5.1-and-7.1).)
+- "Publish this video with enhancement on." (Premium+ or Creator+: upscales your video up to 4K, within your 120 minutes a month. With Creator+ it also upmixes stereo audio to surround. See [4K Video Upscaling](https://rad.live/docs/getting-started-creators-studios-publishers/4k-video-upscaling/) and [Surround Sound Upmixing](https://rad.live/docs/getting-started-creators-studios-publishers/surround-sound-upmixing-from-stereo-to-5.1-and-7.1).)
 - "Change the description of my newest video."
 - "Make a playlist called Weekend Picks with my three newest videos."
 - "Show the latest comments on my videos."

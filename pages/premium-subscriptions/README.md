@@ -17,7 +17,8 @@ Premium subscriptions to Rad TV give viewers access to exclusive content with no
 | \*Sideload your own Content                                                 | No    | Yes     | Yes      |
 | \*Custom RSS Feed Support (Videos & Volumetric)                             | No    | Yes     | Yes      |
 | \*UPnP Media Renderer/Casting                                               | No    | Yes     | Yes      |
-| AI Generation Credits<sup>1</sup>                                           | No    | 400     | 800      |
+| Rad credits<sup>1</sup>                                                     | 30    | 400     | 1,000    |
+| AI upscaling for Studio videos below 1080p<sup>2</sup>                      | No    | No      | 120 min a month |
 | Private Uploads (150GB of Storage + 900 minutes of transcoding)<sup>1</sup> | No    | No      | Yes      |
 | API Access                                                                  | No    | No      | Yes      |
 
@@ -27,7 +28,9 @@ Premium subscriptions to Rad TV give viewers access to exclusive content with no
 
 \*Volumetric video support is iPhone only.
 
-<sup>1</sup>AI generation credits are renewed every month and do not rollover.
+<sup>1</sup>Rad credits renew on the 1st of every month and do not roll over. They pay for processing jobs (such as 4K upscaling, upmixing, transcoding and loudness) run from ChatGPT, Claude or the Rad TV API, and for Studio AI tools such as thumbnail art. Need more? Turn on pay as you go at [rad.live/credits](https://rad.live/credits).
+
+<sup>2</sup>Premium+ and Creator+ include the same 120 minutes of AI upscaling a month for videos you publish in Studio. These minutes are separate from Rad credits. See [4K Video Upscaling](/docs/getting-started-creators-studios-publishers/4k-video-upscaling/).
 
 ## Unlock Your Rad TV Premium Subscriptions
 

@@ -3,11 +3,11 @@ title: Surround Sound Upmixing from Stereo to 5.1 and 7.1
 description: How to upmix your stereo audio to include 5.1 and 7.1 surround mixes.
 ---
 
-Creators who are [Creator+](https://rad.live/payment/?plan=f3145a1a-312f-47c7-8d32-51a3abf527d9) subscribers can now upmix their videos from stereo to surround sound.
+Creators who are [Creator+](https://rad.live/payment/?plan=8b4bf606-a1bd-4ead-90ed-e39341a8cbd3) subscribers can now upmix their videos from stereo to surround sound.
 
 **Upmixing on Rad TV is a straightforward process:**
 
-1. Make sure you are a [Creator+](https://rad.live/payment/?plan=f3145a1a-312f-47c7-8d32-51a3abf527d9) subscriber.
+1. Make sure you are a [Creator+](https://rad.live/payment/?plan=8b4bf606-a1bd-4ead-90ed-e39341a8cbd3) subscriber.
 2. Upload a video in the Creator Studio.
 3. Select the checkbox to Enhance the content.
 4. Click Upload.
