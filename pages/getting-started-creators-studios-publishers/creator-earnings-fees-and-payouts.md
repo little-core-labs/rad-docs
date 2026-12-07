@@ -60,7 +60,7 @@ If your channel had a $2.99 subscription before December 1, 2026, it kept that p
 Rad TV sends your payouts. Stripe does not pay you on its own schedule. Your earnings build up as a balance in your Stripe account, and Rad TV pays that balance out to your bank account in the first week of each month.
 
 - **When:** payouts go out between the 1st and the 7th of each month (UTC), at most one a month.
-- **How much:** it pays your whole available balance in a currency when that balance is at least about $25 (USD 25, CAD 35, CHF 25, NOK 275, EUR 25, GBP 20). A smaller balance carries over to the next month.
+- **How much:** it pays your whole available balance in a currency when that balance is at least about $25 (USD 25, CAD 35, CHF 25, NOK 275, EUR 25, GBP 20, SEK 275, DKK 175, PLN 100, CZK 600, RON 115). A smaller balance carries over to the next month.
 - **Outside the US:** if you're based outside the US, Rad TV pays any balance once 45 days have passed since your last payout that did not fail. So you're paid at least about every two months, whatever the amount. The Creator Terms promise payment at least every 80 days.
 - **In the US:** you're paid at least once a year, whatever the amount.
 - **Available balance:** money becomes available after Stripe's normal processing period. Only available money is paid out.
@@ -78,6 +78,10 @@ You're paid in a later month once that is cleared.
 ### If your bank refuses a payout
 
 Stripe returns the money to your Stripe balance. Rad TV tries again the next month. To fix your bank details, open your Stripe Express dashboard with the **Manage on Stripe** button in Creator Studio > Monetization.
+
+### Refunds and chargebacks
+
+If a fan's payment to you is refunded, or the fan disputes it with their bank (a chargeback), the amount you received for it is taken back from your Stripe balance. If your balance is too low, it comes out of your future earnings. If a chargeback is decided in your favor, that amount is returned to you. A fan who disputes a creator subscription payment loses the subscription.
 
 ## Where payouts work
 

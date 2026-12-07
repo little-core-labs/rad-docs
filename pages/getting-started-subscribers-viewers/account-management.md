@@ -78,6 +78,8 @@ Your subscriptions to individual creators are separate from your Rad TV plan. Se
 
 * **Cancel**: stops the subscription at the end of the period you've paid for. You keep access until then.
 * **Billing paused**: Rad TV has paused billing for that creator's subscriptions for now. You aren't charged while it's paused, and you keep your access to their members-only videos. We email you when billing pauses, and again before you're charged when it restarts.
+* **Payment failed**: your last payment didn't go through. It's retried automatically.
+* **Ended**: the subscription is over and you're no longer charged. A subscription also ends if you dispute one of its payments with your bank.
 
 - - -
 
