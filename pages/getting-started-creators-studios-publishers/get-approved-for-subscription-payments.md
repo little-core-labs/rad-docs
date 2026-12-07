@@ -24,7 +24,7 @@ Payouts work in the US, Canada, Switzerland, Norway and Liechtenstein. UK and EU
 
 ## 3. Outside the US: upload a W-8BEN
 
-If you're outside the US, upload a signed W-8BEN (for individuals) or W-8BEN-E (for entities) in Creator Studio > Monetization. Rad TV reviews it. Fans can't pay you until your form is approved, and payouts are held while it is missing or expired. An approved form lasts 3 calendar years. You get a reminder 60 days before it expires.
+If you're outside the US, upload a signed W-8BEN (for individuals) or W-8BEN-E (for entities) in Creator Studio > Monetization. Rad TV reviews it. Fans can't pay you until your form is approved, and payouts are held while it is missing or expired. An approved form lasts until the end of the third calendar year after the year you sign it. You get a reminder 60 days before it expires.
 
 ## 4. Set your price, switch on tips, or both
 
