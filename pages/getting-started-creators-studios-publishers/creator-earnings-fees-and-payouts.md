@@ -105,9 +105,23 @@ Rad TV is a US platform, so creators outside the US need a US tax form on file. 
 
 - Fans can't pay you until Rad TV approves your form.
 - Your payouts are held while your form is missing or expired.
-- An approved form lasts 3 calendar years.
-- You get a reminder 60 days before your form expires, and a notice when it expires.
-- If no valid form is approved within 30 days after your form expires, Rad TV pauses billing on your creator subscriptions. Your fans are not charged and keep their access. When a new form is approved, billing resumes.
+- An approved form lasts until the end of the third calendar year after you sign it. Upload a new one before then.
+
+#### If your form expires
+
+Upload your new form early: Rad TV needs time to review it, and only an approved form keeps things running. Here's what happens if a form expires without a new one approved, and what we tell you along the way:
+
+| When | What happens | What we email you |
+| --- | --- | --- |
+| 60 days before it expires | Nothing changes yet. You can upload your new form in Creator Studio. | A reminder |
+| The day after it expires | Payouts to your bank are held (your earnings wait safely in your Stripe balance). New fans can't subscribe or tip. Your members are still billed. | A notice with the date billing will pause |
+| 7 days before billing pauses | Nothing changes yet. | A warning, which says so if your new form is already in review |
+| 31 days after it expires | **Billing on your creator subscriptions pauses.** Your members aren't charged and keep their access, so you don't earn from them while billing is paused. | A notice that billing is paused |
+| When a new form is approved | Billing and payouts restart on their own. Members are charged again from their next billing date. | A notice that billing has restarted |
+
+While billing is paused, Creator Studio shows it on your dashboard, in the Monetization menu (**Action needed**) and on the Monetization page.
+
+Your members are emailed when billing pauses and again before they're charged when it restarts. We never tell them why. Each email has the steps to fix it: download [Form W-8BEN](https://www.irs.gov/pub/irs-pdf/fw8ben.pdf) or [W-8BEN-E](https://www.irs.gov/pub/irs-pdf/fw8bene.pdf), fill it in, sign and date it, and upload it in [Creator Studio > Monetization](https://rad.live/studio/monetization/).
 
 Rad TV can't give tax advice. For questions about your own taxes, talk to a tax professional.
 
