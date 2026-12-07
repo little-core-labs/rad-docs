@@ -58,7 +58,7 @@ Each run uses Rad credits from your monthly allowance:
 
 Studio shows the cost and your balance before you click. Every try counts as a run, including **Try again**.
 
-Monthly Rad credits by plan: Free 30, Premium 400, Premium+ 1,000, Creator+ 2,000. They renew on the 1st of every month (UTC) and don't roll over. If you run out, you can wait for the 1st or turn on pay as you go at [rad.live/credits](https://rad.live/credits).
+Monthly Rad credits by plan: Free 30, Premium 400, Premium+ 1,000, Creator+ 2,000. They renew on the 1st of every month (UTC) and don't roll over. If you run out, you can wait for the 1st or turn on pay as you go at [rad.live/credits](https://rad.live/credits). See [Rad Credits](/docs/getting-started-creators-studios-publishers/rad-credits/) for everything else credits pay for.
 
 ## Good to know
 

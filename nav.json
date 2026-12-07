@@ -7,64 +7,87 @@
       "page": "getting-started-creators-studios-publishers/README",
       "children": [
         {
-          "page": "getting-started-creators-studios-publishers/customizing-your-rad-tv-channel"
+          "page": "getting-started-creators-studios-publishers/set-up-your-channel",
+          "children": [
+            {
+              "page": "getting-started-creators-studios-publishers/customizing-your-rad-tv-channel"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/get-verified"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/upload-and-monetize-videos"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/create-content-playlists"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/vr-and-portrait-content-faq"
+            }
+          ]
         },
         {
-          "page": "getting-started-creators-studios-publishers/upload-and-monetize-videos"
+          "page": "getting-started-creators-studios-publishers/earn-from-your-videos",
+          "children": [
+            {
+              "page": "getting-started-creators-studios-publishers/get-approved-for-subscription-payments"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/sell-subscription-video"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/maximize-your-earnings"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/sell-individual-videos"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/pricing-onchain-art"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/become-an-approved-creator-legacy"
+            }
+          ]
         },
         {
-          "page": "getting-started-creators-studios-publishers/ai-titles-descriptions-and-thumbnail-art"
+          "page": "getting-started-creators-studios-publishers/ai-tools-in-studio",
+          "children": [
+            {
+              "page": "getting-started-creators-studios-publishers/ai-titles-descriptions-and-thumbnail-art"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/ai-multilingual-subtitle-generation"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/4k-video-upscaling"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/surround-sound-upmixing-from-stereo-to-5.1-and-7.1"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/rad-credits"
+            }
+          ]
         },
         {
-          "page": "getting-started-creators-studios-publishers/sell-individual-videos"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/sell-subscription-video"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/4k-video-upscaling"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/surround-sound-upmixing-from-stereo-to-5.1-and-7.1"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/ai-multilingual-subtitle-generation"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/create-content-playlists"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/use-rad-tv-in-claude-and-chatgpt"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/distribute-your-fast-channel"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/embed-video-from-rad-tv"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/publish-rss-from-outside-server"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/get-verified"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/get-approved-for-subscription-payments"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/become-an-approved-creator-legacy"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/pricing-onchain-art"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/maximize-your-earnings"
-        },
-        {
-          "page": "getting-started-creators-studios-publishers/vr-and-portrait-content-faq"
+          "page": "getting-started-creators-studios-publishers/distribute-and-connect",
+          "children": [
+            {
+              "page": "getting-started-creators-studios-publishers/use-rad-tv-in-claude-and-chatgpt"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/distribute-your-fast-channel"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/embed-video-from-rad-tv"
+            },
+            {
+              "page": "getting-started-creators-studios-publishers/publish-rss-from-outside-server"
+            }
+          ]
         }
       ]
     },
