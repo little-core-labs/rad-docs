@@ -62,6 +62,7 @@ At any point you can hit the 'Save' button to save your progress.
 ![](/assets/IMG_5821.webp)
 
 * Set the title of your video and add a summary including any links
+  * Stuck on a title? Click **Write title and description for me** under the Title field. See [AI Titles, Descriptions and Thumbnail Art](/docs/getting-started-creators-studios-publishers/ai-titles-descriptions-and-thumbnail-art/).
 * Upload a thumbnail image that will be displayed everywhere your video is shown on Rad TV
   * This image needs to be 1920x1080 (16:9)
     * JPG, PNG, GIF, or SVG
