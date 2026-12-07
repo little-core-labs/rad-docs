@@ -13,12 +13,17 @@ Both are optional, and nothing changes on your video until you pick what you wan
 ## Write title and description for me
 
 1. Open [My Videos](https://rad.live/studio/videos/) in Creator Studio and click the edit button on a video.
-2. Under the **Title** field, click **Write title and description for me**.
+2. Under the **Title** field, click **Write title and description for me**. The line under the button shows what a run costs and how many credits you have.
+
+   ![The Write title and description for me button under the Title field in Creator Studio](/assets/studio-ai-write-button.webp)
+
 3. After a few seconds you'll see a card called **Written for you** with:
    * five title options, each with a **Use** button
    * a description, with **Use description**
    * a short summary, with **Use summary**
    * suggested categories from Rad TV's list, with **Use categories**
+
+   ![The Written for you card, with five title options, a description, a short summary and categories, each with a Use button](/assets/studio-ai-written-for-you.webp "Written for you")
 4. Click **Use** on anything you like. It fills in that field (the button then reads **Added**), and you can still edit it.
 5. Not quite right? Type a note in **Anything to steer? (optional)**, such as "funnier", "shorter" or "mention the guest", and click **Try again**. Each try is a new run.
 6. Click **Done** to close the card, then **Save**.
@@ -31,7 +36,12 @@ Your main thumbnail is landscape (16:9). Some places on Rad TV show tall or squa
 
 1. In the video editor, find the **Thumbnail** section and pick **Portrait** or **Square**.
 2. Click **Make it for me**.
+
+   ![The Thumbnail section with Portrait selected and the Make it for me button](/assets/studio-ai-make-it-for-me.webp)
+
 3. You'll see a card called **Made for you** with the suggested art and a short note on why it was chosen. It's made from your thumbnail and frames from your video, and it is checked so it doesn't cut off title text or faces.
+
+   ![The Made for you card with portrait art, a note on why it was chosen, and Use this, Adjust and Dismiss buttons](/assets/studio-ai-made-for-you.webp "Made for you")
 4. Click **Use this** to add it, **Adjust** to move the crop yourself, or **Dismiss**.
 5. Click **Save**.
 
@@ -55,3 +65,4 @@ Monthly Rad credits by plan: Free 30, Premium 400, Premium+ 1,000, Creator+ 2,00
 * Suggestions are written by AI. Read them before you use them, especially names, numbers and claims about your video.
 * Only you can run these tools on your own videos, and nothing is published or changed until you save.
 * Better captions make better titles. See [AI Subtitles](/docs/getting-started-creators-studios-publishers/ai-multilingual-subtitle-generation/).
+* The pictures on this page use the opening of [Tears of Steel](https://mango.blender.org/) by the Blender Foundation, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). They show 30 credits a run, the price for our best writer. Your price may be lower.
