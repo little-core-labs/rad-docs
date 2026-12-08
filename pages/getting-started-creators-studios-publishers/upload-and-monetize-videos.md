@@ -21,7 +21,7 @@ You will be taken to a page that looks like this
 
 * Rad TV supports a wide range of video file types including WEBM, MP4, M4V, MOV, MKV, AVI, and MXF
 * Landscape, Portrait, Square
-* Video files must be less than 100GB in size
+* Each video file can be up to 15 GB. For a long 4K video, export it as H.265 (HEVC) to keep it under the limit, or split it into parts
 * Max resolution is 4K (3840 x 2160)
 
 This layout selection screen will pop up 👇
