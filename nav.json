@@ -40,15 +40,6 @@
             },
             {
               "page": "getting-started-creators-studios-publishers/maximize-your-earnings"
-            },
-            {
-              "page": "getting-started-creators-studios-publishers/sell-individual-videos"
-            },
-            {
-              "page": "getting-started-creators-studios-publishers/pricing-onchain-art"
-            },
-            {
-              "page": "getting-started-creators-studios-publishers/become-an-approved-creator-legacy"
             }
           ]
         },
@@ -178,9 +169,6 @@
     },
     {
       "page": "rad-tv-partnerships-for-businesses"
-    },
-    {
-      "page": "rad-tv-blockchain-integrations"
     },
     {
       "page": "rad-tv-community-updates"

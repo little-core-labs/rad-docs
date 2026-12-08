@@ -129,6 +129,10 @@ Your members are emailed when billing pauses and again before they're charged wh
 
 Rad TV can't give tax advice. For questions about your own taxes, talk to a tax professional.
 
+## Notifications
+
+We tell you in your Rad notifications and by email when a fan starts a creator subscription and when a fan tips you. Those emails are on to start with, and you can switch them off in your [notification settings](https://rad.live/edit-account/?activeTab=notifications). Emails about chargebacks are always sent, since they concern your money.
+
 ## See your earnings
 
 - **Creator Studio:** your earnings dashboard is in [Creator Studio > Monetization](https://rad.live/studio/monetization/).

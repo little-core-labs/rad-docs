@@ -11,11 +11,11 @@ On top of that we are featuring creator content across our entire platform inclu
 
 **How does your channel make you feel?**
 
-* Are you satisfied with the presentation of your individual pieces of content and your channel to potential buyers?
+* Are you satisfied with the presentation of your videos and your channel to potential subscribers?
 * Do you have a professional channel banner?
 * Do you have cover images on your videos?
 * Does your content have a title that accurately describes your content to generate the click you are looking for?
-  * Does your content have rich descriptions and is it clear what buyers are purchasing?
+  * Does your content have rich descriptions and is it clear what fans get when they subscribe?
 
 If you need to spice it up a bit, head to your [Creator Dashboard](https://rad.live/channel/) and click the Edit Channel button in the left navigation.
 
@@ -49,7 +49,7 @@ As creators we understand the feeling of endless promotion and how it can seem l
 
 **Collaborate with other creators or even marketers**
 
-Consider collaborating with another creator on a piece or collection for cross-promotion and a collective tag team!
+Consider collaborating with another creator on a video or series for cross-promotion and a collective tag team!
 
 Want to know what you keep from each subscription and tip, and when you get paid? See [Creator Earnings: Fees, Payouts and Tax Forms](/docs/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts/).
 

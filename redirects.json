@@ -27,5 +27,9 @@
   "/getting-started-developer-api/managing-channels": "https://developers.rad.live/docs/graphql/identity/",
   "/getting-started-developer-api/managing-playlists": "https://developers.rad.live/docs/graphql/playlists/",
   "/getting-started-developer-api/managing-content": "https://developers.rad.live/docs/graphql/content-management/",
-  "/getting-started-developer-api/graphql-basics": "https://developers.rad.live/docs/graphql/"
+  "/getting-started-developer-api/graphql-basics": "https://developers.rad.live/docs/graphql/",
+  "/getting-started-creators-studios-publishers/sell-individual-videos": "/getting-started-creators-studios-publishers/earn-from-your-videos",
+  "/getting-started-creators-studios-publishers/pricing-onchain-art": "/getting-started-creators-studios-publishers/creator-earnings-fees-and-payouts",
+  "/getting-started-creators-studios-publishers/become-an-approved-creator-legacy": "/getting-started-creators-studios-publishers/get-approved-for-subscription-payments",
+  "/rad-tv-blockchain-integrations": "/rad-tv-partnerships-for-businesses"
 }

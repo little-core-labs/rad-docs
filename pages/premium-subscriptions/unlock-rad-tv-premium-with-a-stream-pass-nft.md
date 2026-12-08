@@ -11,7 +11,7 @@ hidden: true
   \
   Public Sale Price: .025 ETH (+ Gas Fees; check gas fees in our discord server bot commands channel, *subject to change*)
 * **Step 3:** Select the number of Stream Passes you would like to purchase and Click “Mint your Stream Pass” and go through the transaction approvals in your wallet.\
-  If you have any questions or need help with minting, feel free to message in our [discord](https://discord.gg/radnftv).
+  If you have any questions or need help with minting, feel free to message in our [discord](https://discord.gg/radtv).
 * **Step 4:** On a successful mint, you should see the following page
 
 ![](/assets/image3.png)
