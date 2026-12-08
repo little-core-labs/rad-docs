@@ -8,7 +8,7 @@ description: >-
 Here's how to start earning from creator subscriptions and tips. It's free: you don't need a paid plan.
 
 > [!NOTE]
-> This page used to describe the Approved Creator program, connecting a wallet, and adding videos to Rad TV Premium. None of that applies anymore. You now earn from creator subscriptions and tips, and Stripe pays you to your bank account.
+> This page used to describe the Approved Creator program and adding videos to Rad TV Premium. None of that applies anymore. You now earn from creator subscriptions and tips, and Stripe pays you to your bank account.
 
 ## 1. Get your channel verified
 

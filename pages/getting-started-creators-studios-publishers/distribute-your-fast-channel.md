@@ -52,4 +52,4 @@ And that’s it — your FAST Channel is now distributed to over 6 billion devic
 
 *\*Note: It is important not confuse your Creator Channel with your Live TV channels. A Creator Channel which you will need to create in order to access the Live TV functionality.*
 
-Have questions? Reach out via [Discord](https://discord.gg/radtv) or DM us on [𝕏](https://x.com/radnftv).
+Have questions? Reach out via [Discord](https://discord.gg/radtv) or DM us on [𝕏](https://x.com/RadTV__).
