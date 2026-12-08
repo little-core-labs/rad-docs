@@ -81,7 +81,7 @@ Stripe returns the money to your Stripe balance. Rad TV tries again the next mon
 
 ### Refunds and chargebacks
 
-If a fan's payment to you is refunded, or the fan disputes it with their bank (a chargeback), the amount you received for it is taken back from your Stripe balance. For a chargeback, Stripe's dispute fee ($15 in the US) is taken too, as the [Creator Terms](https://rad.live/creator-terms-of-service/) allow. If your balance is too low, the rest comes out of your future earnings before your next payout. If a chargeback is decided in your favor, the payment is returned to you, but Stripe keeps its dispute fee either way. A fan who disputes a creator subscription payment loses the subscription.
+If a fan's payment to you is refunded, or the fan disputes it with their bank (a chargeback), the amount you received for it is taken back from your Stripe balance. For a chargeback, Stripe's dispute fee ($15 in the US) is taken too, as the [Creator Terms](https://rad.live/creator-terms-of-service/) allow. If your balance is too low, the rest comes out of your future earnings before your next payout. If a chargeback is decided in your favor, the payment is returned to you, but Stripe keeps its dispute fee either way. A fan who disputes a creator subscription payment loses the subscription. We let you know in your Rad notifications and by email when a chargeback takes money from your earnings, and again if the payment comes back.
 
 ## Where payouts work
 
