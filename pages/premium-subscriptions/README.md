@@ -38,6 +38,8 @@ Premium subscriptions to Rad TV give viewers access to exclusive content with no
 
 Subscribe to Rad TV Premium for $6.99/month or Rad TV Premium+ for $29.99/month
 
+Premium+ and Creator+ start with a 7-day free trial for new accounts, paid with a card or PayPal. Cancel before the trial ends and you won't be charged. Every plan renews until you cancel: to avoid the next charge, cancel by 11:59 PM Central Time on the day before your next billing date. See [Cancel a Subscription](/docs/premium-subscriptions/cancel-a-subscription/).
+
 Learn more and subscribe here: [rad.live/pricing](https://rad.live/pricing/)
 
 ## Sideloading Only License
