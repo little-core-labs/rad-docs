@@ -58,13 +58,13 @@ By clicking "Edit Subscription," you are taken to a detailed view of your billin
 * **Billing Summary**: A clear breakdown of your current plan, billing interval, next charge date, and the total monthly cost.
 * **Payment Method**: Displays the current payment method on file (e.g., American Express ending in 1001).
   * **Update Payment**: Click this to change or update your credit card information.
-* **Cancel Subscription**: Use this link to stop your subscription from renewing at the end of the current billing cycle.
+* **Cancel Subscription**: Use this link to stop your subscription from renewing at the end of the current billing cycle. To avoid the next charge, cancel by 11:59 PM Central Time on the day before your next billing date. Cancelling a free trial ends it right away, and you won't be charged.
 
 #### Payment Issues
 
 ![](/assets/rad-account-management-2c-subscription-issue.webp)
 
-If there has been an issue with charging your payment method you will see an error message. Clicking on the Reactivate Subscription button will open a window where you can enter a new payment method.
+If there has been an issue with charging your payment method you will see an error message. We try the payment again 7 days after it failed and once more 7 days later. If both fail, the plan ends. Clicking on the Reactivate Subscription button will open a window where you can enter a new payment method.
 
 ![](/assets/rad-account-management-2d-subscription-reactivate.png)
 
