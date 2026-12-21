@@ -8,30 +8,32 @@ The Rad TV connector lets an AI assistant work with your own Rad TV account and 
 ## What you need
 
 - A Rad TV account with an active subscription.
-- Claude on any plan (the Free plan allows one custom connector), or a paid ChatGPT plan. On Claude Team and Enterprise, and on ChatGPT Business, Enterprise and Edu, your workspace admin may need to add or allow the connector.
+- Claude on any plan, or a paid ChatGPT plan. On Claude Team and Enterprise, and on ChatGPT Business, Enterprise and Edu, your workspace admin may need to add or allow the connector.
 - For the YouTube tools only: a YouTube account connected in Rad TV.
 
-Rad TV is on its way to the Claude and ChatGPT directories. Until it's listed, add it by its address, `https://api.rad.live/mcp`, as shown below.
+Rad TV is listed in the Claude directory and in ChatGPT, so you can add it from there.
 
 ## Connect in Claude
 
-1. In Claude, open **Customize > Connectors**.
-2. Select **Add**, then **Add custom connector**.
-3. Name it **Rad TV**, enter `https://api.rad.live/mcp`, and click **Continue**. Keep the sign-in options Claude marks as **Detected**, then click **Add**.
-4. Click **Connect**. The Rad TV sign-in page opens. Sign in and approve access.
-5. In a chat, turn Rad TV on from **+ > Connectors** if it isn't already on.
+1. Open [Rad TV in the Claude directory](https://claude.ai/plugins/id/plugin_01G9SNjPNwoq9tsHMNuFpNpn?via=directory) and add it to Claude. You can also search for **Rad TV** under **Customize > Connectors**.
+2. Click **Connect**. The Rad TV sign-in page opens. Sign in and approve access.
+3. In a chat, turn Rad TV on from **+ > Connectors** if it isn't already on.
 
 On Claude Team and Enterprise plans, an Owner adds the connector under **Organization settings > Connectors**, and each member then connects from **Customize > Connectors**.
 
 ## Connect in ChatGPT
 
-1. Go to [chatgpt.com/plugins](https://chatgpt.com/plugins).
-2. Select the **+** button, then **Add custom MCP server**.
-3. Name it **Rad TV** and enter `https://api.rad.live/mcp` as the server URL. Keep OAuth as the sign-in method.
-4. Review the warning, select **I understand and want to continue**, then **Create as a plugin**.
-5. Click **Connect**, then sign in to Rad TV and approve access.
+1. Open [Rad TV in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afcc3bf4a0081919944fdc24597d406), or search for **Rad TV** at [chatgpt.com/plugins](https://chatgpt.com/plugins).
+2. Click **Connect**, then sign in to Rad TV and approve access.
 
-ChatGPT renames these menus from time to time. If a step looks different, look for the option to add a custom MCP server or connector and use the same address.
+## If you can't find the listing
+
+You can add Rad TV by its address, `https://api.rad.live/mcp`, instead. It is the same connector.
+
+- **Claude:** open **Customize > Connectors**, select **Add**, then **Add custom connector**. Name it **Rad TV**, enter the address and click **Continue**. Keep the sign-in options Claude marks as **Detected**, click **Add**, then **Connect**. The Claude Free plan allows one custom connector.
+- **ChatGPT:** go to [chatgpt.com/plugins](https://chatgpt.com/plugins), select the **+** button, then **Add custom MCP server**. Name it **Rad TV**, enter the address as the server URL and keep OAuth as the sign-in method. Review the warning, select **I understand and want to continue**, then **Create as a plugin** and **Connect**.
+
+Claude and ChatGPT rename these menus from time to time. If a step looks different, look for the option to add a connector or a custom MCP server and use the same address.
 
 ## What you can ask
 
